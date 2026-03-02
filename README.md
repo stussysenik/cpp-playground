@@ -1,7 +1,11 @@
-# cpp-playground
+<div align="center">
 
-course https://codedamn.com/learn/cpp-language
-style guide https://google.github.io/styleguide/cppguide.html https://llvm.org/docs/CodingStandards.html
-https://learn-cpp.org/
-https://www.educative.io/blog/how-to-learn-cpp-the-guide-for-beginners
-https://www.learncpp.com/
+# Cpp Playground
+
+![Status](https://img.shields.io/badge/Status-Active-green?style=flat-square)
+
+</div>
+
+---
+
+A Multi-language learning playground with experiments and exercises.
